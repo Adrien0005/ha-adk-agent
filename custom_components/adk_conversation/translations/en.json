@@ -1,0 +1,21 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to the agent",
+        "description": "Enter the address of the agent container and a Home Assistant long-lived access token (Profile → Security → Long-lived access tokens).",
+        "data": {
+          "api_endpoint": "Agent URL",
+          "ha_token": "Long-lived access token"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "The agent did not answer at that URL. Check that the container is running and the address is reachable from Home Assistant."
+    },
+    "abort": {
+      "single_instance_allowed": "Already configured.",
+      "reconfigure_successful": "Settings updated."
+    }
+  }
+}

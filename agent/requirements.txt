@@ -1,0 +1,5 @@
+google-adk>=2.0.0,<3.0.0
+ha-mcp>=9.0.0,<10.0.0
+mcp>=2.0.0,<3.0.0
+fastapi>=0.136.0
+uvicorn[standard]>=0.32.0

@@ -1,0 +1,13 @@
+services:
+  agent:
+    build: ./agent
+    container_name: ha-adk-agent
+    restart: unless-stopped
+    ports:
+      - "8082:8080"
+    env_file: .env
+    volumes:
+      - agent-data:/data   # chat sessions and uploaded images
+
+volumes:
+  agent-data:
