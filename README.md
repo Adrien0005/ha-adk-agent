@@ -4,6 +4,8 @@ An AI agent for **Home Assistant**, built with [Google ADK](https://google.githu
 
 Chat with your home from a sidebar panel or through Assist. The agent reads states, controls devices, writes automations and scenes, edits dashboards, and can search the web. It works on your real Home Assistant through [ha-mcp](https://github.com/homeassistant-ai/ha-mcp).
 
+![Chat panel in the Home Assistant sidebar](docs/screenshot.png)
+
 ```
 Home Assistant  <-->  adk_conversation integration  <-->  agent container  <-->  Gemini
    (chat panel, Assist)                                  (ADK + ha-mcp tools)
